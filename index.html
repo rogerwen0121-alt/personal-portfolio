@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="個人履歷與作品集網站，展示技能、學習經歷與專案作品。">
+  <title>個人履歷｜Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="回到首頁"><span class="brand-mark">P.</span><span>PORTFOLIO</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="開啟導覽選單" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主要導覽">
+      <a href="#about">關於我</a><a href="#skills">技能</a><a href="#experience">經歷</a><a href="#projects">作品</a><a href="#contact" class="nav-cta">聯絡我 ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN TO LEARN & CREATE</p>
+        <h1>你好，我是<br><span class="gradient-text">你的名字。</span></h1>
+        <p class="hero-lead">一位喜歡探索新事物、把想法化為作品的學生。這裡記錄我的學習歷程、技能與專案。</p>
+        <div class="hero-actions"><a class="button button-primary" href="#projects">瀏覽作品 <span>↗</span></a><a class="button button-quiet" href="#about">認識我 ↓</a></div>
+        <div class="hero-meta"><span>📍 Taiwan</span><span>✦ Student / Learner</span></div>
+      </div>
+      <div class="hero-art" aria-label="個人介紹裝飾圖形">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card"><div class="avatar-placeholder">✦</div><span class="card-kicker">MY JOURNEY</span><strong>Learn.<br>Build.<br>Grow.</strong><span class="card-foot">EST. 2026 <span>↗</span></span></div>
+        <span class="floating-chip chip-top">創意 ✳</span><span class="floating-chip chip-bottom">持續進步 ↗</span>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><h2>關於我<span class="heading-dot">.</span></h2></div>
+      <div class="about-grid"><p class="about-statement">我相信每一次嘗試，<span>都能讓自己更靠近想成為的樣子。</span></p><div class="about-detail"><p>我喜歡透過實作學習，從規劃、嘗試到修正，享受把一個想法逐步完成的過程。目前持續累積網頁設計、團隊合作與專案整理的經驗。</p><div class="info-grid"><div><small>目前身份</small><strong>學生</strong></div><div><small>所在地</small><strong>台灣</strong></div><div><small>關注領域</small><strong>設計・科技・管理</strong></div><div><small>個人特質</small><strong>負責・好奇・合作</strong></div></div></div></div>
+    </section>
+
+    <section class="content-section section-shell" id="skills">
+      <div class="section-heading"><p class="eyebrow">02 / SKILLS</p><h2>技能工具<span class="heading-dot">.</span></h2><p class="section-intro">持續練習，讓每一項技能都成為解決問題的工具。</p></div>
+      <div class="skills-grid" id="skillsGrid">
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon">⌘</span><span class="skill-number">01</span></div><h3>HTML / CSS</h3><p>網頁結構、版面配置與響應式設計。</p><div class="skill-track"><span style="--level:72%"></span></div><small>學習中・基礎應用</small></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon">JS</span><span class="skill-number">02</span></div><h3>JavaScript</h3><p>互動效果、事件處理與基礎程式邏輯。</p><div class="skill-track"><span style="--level:48%"></span></div><small>學習中・持續練習</small></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon">✳</span><span class="skill-number">03</span></div><h3>團隊溝通</h3><p>協調分工、表達想法與共同完成目標。</p><div class="skill-track"><span style="--level:82%"></span></div><small>實作經驗・持續精進</small></article>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="experience">
+      <div class="section-heading"><p class="eyebrow">03 / EXPERIENCE</p><h2>學習經歷<span class="heading-dot">.</span></h2></div>
+      <div class="timeline">
+        <article class="timeline-item"><span class="timeline-date">高中階段</span><div><h3>班級幹部與團隊協作</h3><p>協助班級事務、溝通同學需求並安排工作，練習責任分配與問題處理。</p><span class="tag">Leadership</span></div></article>
+        <article class="timeline-item"><span class="timeline-date">專題學習</span><div><h3>永續材料與減碳議題研究</h3><p>整理 PLA 等材料的特性與應用限制，從資料蒐集、分析到成果呈現，培養研究與表達能力。</p><span class="tag">Research</span></div></article>
+        <article class="timeline-item"><span class="timeline-date">課程實作</span><div><h3>高科技化工營體驗</h3><p>參與手工皂製作活動，認識材料、配方與實作流程，將課堂概念連結到實際體驗。</p><span class="tag">Hands-on</span></div></article>
+      </div>
+    </section>
+
+    <section class="content-section section-shell" id="projects">
+      <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>作品集<span class="heading-dot">.</span></h2><p class="section-intro">整理學習過程中的練習與成果，持續更新中。</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured"><div class="project-visual visual-one"><span>01</span><div class="visual-shape">PLA</div><small>RESEARCH / SUSTAINABILITY</small></div><div class="project-info"><div><span class="project-type">專題研究</span><h3>PLA 材料與永續應用</h3><p>整理生物可分解材料的特性、優勢與回收限制，思考材料選擇與環境影響。</p></div><a href="#contact" aria-label="詢問 PLA 專題">↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-two"><span>02</span><div class="visual-shape">SOAP</div><small>WORKSHOP / CHEMISTRY</small></div><div class="project-info"><div><span class="project-type">課程實作</span><h3>手工皂製作體驗</h3><p>透過營隊實作認識原料與製作流程，記錄操作與觀察心得。</p></div><a href="#contact" aria-label="詢問手工皂作品">↗</a></div></article>
+        <article class="project-card"><div class="project-visual visual-three"><span>03</span><div class="visual-shape">WEB</div><small>FRONTEND / DEVELOPMENT</small></div><div class="project-info"><div><span class="project-type">網頁開發</span><h3>個人履歷網站</h3><p>運用 HTML、CSS 與 JavaScript 建立單頁式網站，練習 Git 版本控制。</p></div><a href="#home" aria-label="回到履歷網站首頁">↗</a></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section section-shell" id="contact"><div><p class="eyebrow">05 / CONTACT</p><h2>一起交流，<br><span class="gradient-text">讓想法開始。</span></h2><p>歡迎透過 Email 或社群平台與我聯絡。</p></div><div class="contact-links"><a href="mailto:your.email@example.com">your.email@example.com <span>↗</span></a><a href="https://github.com/" target="_blank" rel="noreferrer">GitHub <span>↗</span></a><a href="https://www.threads.net/" target="_blank" rel="noreferrer">Threads / Instagram <span>↗</span></a></div></section>
+  </main>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">P.</span><span>PORTFOLIO</span></a><span>© <span id="year"></span> Your Name. Made with curiosity.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
