@@ -9,12 +9,12 @@
 
 ## 資料來源與 AI 協作
 
-作品摘要依使用者提供的 PLA、負排放與抗震實驗報告整理。ChatGPT 協助網站程式、版面與 GitHub 操作。原始報告含個人資料，未公開上傳。
+作品摘要依使用者提供的 PLA、負排放與抗震實驗報告整理。ChatGPT 協助網站程式、版面與 GitHub 操作。三份原始報告已由使用者上傳並連結至作品集。
 
 ## 部署
 
-GitHub Pages 預定由 main / root 部署，需在 Settings > Pages 啟用。
+GitHub Pages 已設定由 main / root 部署：[網站](https://rogerwen0121-alt.github.io/personal-portfolio/)。
 
 ## Git revert 紀錄
 
-尚待執行實際 git revert 指令；完成後補上 commit SHA、原因及結果。
+為練習版本還原，先建立不影響網站的測試檔案 revert-demo.txt（commit e7ee47d）。使用 `git revert e7ee47d --no-edit` 撤銷測試修改，再執行 `git push origin main`。還原 commit： [5cb7886](https://github.com/rogerwen0121-alt/personal-portfolio/commit/5cb7886d5b9ca96ae9e281c195cffa66592010c5)。結果：移除測試檔案、保留完整歷史，正式網站內容不變。
